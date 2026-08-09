@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Watch & Continue</title>
+<style>
+  body{margin:0;background:#000;height:100vh;display:flex;align-items:center;justify-content:center;font-family:sans-serif}
+  video{max-width:100%;max-height:100vh}
+  #msg{position:fixed;bottom:20px;color:#aaa;font-size:14px}
+</style>
+</head>
+<body>
+<video id="v" src="video.mp4" autoplay playsinline controls></video>
+<div id="msg">Video khatam hote hi form pe le jayega...</div>
+<script>
+  const v = document.getElementById('v');
+  v.addEventListener('ended', function(){
+    window.location.href = "https://docs.google.com/forms/d/e/1FAIpQLSe0tJarLPH8pqygxZ-l9FW68ut-TWDybD9LIIThScO__bPbJg/viewform";
+  });
+</script>
+</body>
+</html>
